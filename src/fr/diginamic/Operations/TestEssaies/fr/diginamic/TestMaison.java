@@ -2,8 +2,22 @@ package fr.diginamic.Operations.TestEssaies.fr.diginamic;
 
 import fr.diginamic.maison.*;
 
+/**
+ * Classe exécutable permettant de tester la classe Maison : ajout de
+ * différentes pièces, calcul des superficies, comptage des chambres
+ * et contrôle des pièces invalides.
+ *
+ * @author xavier2734
+ * @version 1.0
+ */
 public class TestMaison {
 
+    /**
+     * Point d'entrée du test : crée une maison, y ajoute des pièces, affiche
+     * les superficies et le nombre de chambres, puis teste des cas invalides.
+     *
+     * @param args Les arguments de la ligne de commande (non utilisés ici).
+     */
     public static void main(String[] args) {
 
         Maison maison = new Maison();  // Création de la maison
@@ -29,10 +43,10 @@ public class TestMaison {
 
     }
 }
-///  Méthode qui fonctionne pour toutes les pièces, lié a (<? extends Piece>) dans la class Maison ///
-///  System.out.println("Surface des chambres : " + maison.superficieType(Chambre.class)); ///
-///  System.out.println("Nombre de chambres : " + maison.nombrePiecesType(Chambre.class)); ///
-/// exemple, ça remplace 5 metodes : ///
+//  Méthode qui fonctionne pour toutes les pièces, lié a (<? extends Piece>) dans la classe Maison
+//  System.out.println("Surface des chambres : " + maison.superficieType(Chambre.class));
+//  System.out.println("Nombre de chambres : " + maison.nombrePiecesType(Chambre.class));
+// exemple, ça remplace 5 méthodes :
 /* maison.nombrePiecesType(Chambre.class);
 
 maison.nombrePiecesType(Cuisine.class);
@@ -42,4 +56,3 @@ maison.nombrePiecesType(Salon.class);
 maison.nombrePiecesType(WC.class);
 
 maison.nombrePiecesType(SalleDeBain.class);*/
-
