@@ -2,8 +2,21 @@ package fr.diginamic.Operations.TestEssaies.fr.diginamic;
 
 import fr.diginamic.Operations.CalculMoyenne;
 
+/**
+ * Classe exécutable permettant de tester la classe CalculMoyenne
+ * à travers deux séries de valeurs, entières puis décimales.
+ *
+ * @author xavier2734
+ * @version 1.0
+ */
 public class TestMoyenne {
 
+    /**
+     * Point d'entrée du test : ajoute des valeurs à deux objets CalculMoyenne
+     * indépendants et affiche la moyenne obtenue pour chacun.
+     *
+     * @param args Les arguments de la ligne de commande (non utilisés ici).
+     */
     public static void main(String[] args) {
 
         System.out.println("---- test1 ----");  // Affichage de test1
