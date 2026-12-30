@@ -14,7 +14,7 @@ public class TestEnumeration {
      * Point d'entrée du test : affiche toutes les saisons, puis retrouve
      * une saison à partir de son nom et une autre à partir de son numéro.
      */
-    static void main() {
+        public static void main(String[] args) {
         for (Saison saison : Saison.values()) {  //  Utilisez une boucle pour afficher toutes les saisons
             System.out.println(saison.getNom());
         }
@@ -27,8 +27,8 @@ public class TestEnumeration {
         int numero = 3 ;  //  Développez une méthode dans votre énumération qui retourne une instance
                           //  de Saison en fonction du numéro d’ordre. Utilisez cette méthode afin de vérifier
                           //  que c’est bien AUTOMNE qui est retournée lorsque vous la testez avec la variable numero
-        Saison Chiffre = Saison.getSaisonParNumero(numero);
-        System.out.println(Chiffre);
+        Saison chiffre = Saison.getSaisonParNumero(numero);
+        System.out.println(chiffre);
 
     }
 }
