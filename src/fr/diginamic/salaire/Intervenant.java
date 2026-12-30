@@ -7,7 +7,7 @@ package fr.diginamic.salaire;
  * @author xavier2734
  * @version 1.0
  */
-public abstract class Intervenant {
+public abstract class Intervenant { 
 
     // Informations communes à tous les intervenants
     /** Nom de l'intervenant. */
