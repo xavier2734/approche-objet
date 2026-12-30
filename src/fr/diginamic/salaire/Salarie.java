@@ -7,7 +7,7 @@ package fr.diginamic.salaire;
  * @author xavier2734
  * @version 1.0
  */
-public class Salarie extends Intervenant{
+public class Salarie extends Intervenant{ 
 
     // Salaire mensuel fixe
     private double salaireMensuel;
