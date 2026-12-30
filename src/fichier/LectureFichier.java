@@ -24,7 +24,7 @@ public class LectureFichier {
      */
     public static void main(String[] args) throws IOException {
 
-        Path pathFichier = Paths.get("recensement.csv");
+                Path pathFichier = Paths.get("recensement.csv");
 
         // Lecture de toutes les lignes
         List<String> lignes = Files.readAllLines(pathFichier);
