@@ -27,7 +27,7 @@ public class CreerFichier {
     public static void main(String[] args) throws IOException {
 
         // Etape 1 : j'ai besoin d'un path construit à partir du chemin
-        Path pathFichier = Paths.get("C:/Users/Vigneron/desktop/approche-objet/recensement.csv");
+                Path pathFichier = Paths.get("recensement.csv");
 
         // Etape 2 : lecture du contenu et stockage dans une liste : lignes
         List<String> lignes = Files.readAllLines(pathFichier);
@@ -65,7 +65,7 @@ public class CreerFichier {
         }
 
         // Etape 6: crée le fichier de sortie
-        Path pathOut = Paths.get("C:/Users/Vigneron/desktop/approche-objet/recensement25k.csv");
+                Path pathOut = Paths.get("recensement25k.csv");
         Files.write(pathOut, lignesOut);
     }
 
