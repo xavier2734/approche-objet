@@ -61,7 +61,7 @@ public class TestStringBuilder {
         String resultat = "";
 
         for (int i = 1; i <= 100000; i++) {
-            resutat = resutat + i;
+            resultat = resultat + i;
         }
 
         long fin2 = System.currentTimeMillis();
